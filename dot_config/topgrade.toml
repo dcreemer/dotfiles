@@ -2,5 +2,5 @@
 first = ["chezmoi"]
 display_time = true
 cleanup = true
-skip_notify = true
+notify_end = "never"
 disable = ["containers", "claude_code", "pip3", "tailscale"]
